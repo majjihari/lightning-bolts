@@ -104,7 +104,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -153,3 +152,5 @@ tests/test-reports/
 **/FashionMNIST
 **/dac
 **_binary
+config.bat
+node_modules
